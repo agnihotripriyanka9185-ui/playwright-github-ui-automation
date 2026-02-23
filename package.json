@@ -1,0 +1,13 @@
+{
+  "name": "github-ui-automation",
+  "version": "1.0.0",
+  "description": "GitHub UI Automation Framework using Playwright",
+  "scripts": {
+    "test": "npx playwright test",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0",
+    "dotenv": "^16.4.0"
+  }
+}
